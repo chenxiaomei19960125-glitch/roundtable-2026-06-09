@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>腾讯 + 纳斯达克 · 今日速报 · 2026-12-24</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-primary: #F7F5F3; --bg-secondary: #FFFFFF; --bg-card: #FFFFFF;
+  --bg-elevated: #FAFAF9; --bg-warm: #F5F2EE; --bg-dark: #2D2926;
+  --text-primary: #2D2926; --text-secondary: #5C5652;
+  --text-muted: #8A8480; --text-light: #A8A29E;
+  --accent: #D97706; --accent-light: #FEF3C7; --accent-hover: #B45309;
+  --border: #E5E2DE; --border-light: #F0EEEC;
+  --red: #DC2626; --green: #059669; --gold: #D97706; --blue: #2563EB;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', Georgia, serif;
+  background: var(--bg-primary); color: var(--text-primary);
+  line-height: 1.8; font-size: 16px; -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 { font-family: inherit; font-weight: 600; letter-spacing: 0.02em; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--accent-hover); }
+.container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+section { padding: 48px 0; }
+nav { position: sticky; top: 0; z-index: 100; height: 56px; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; background: rgba(247,245,243,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-light); }
+.nav-logo { font-weight: 600; font-size: 0.95rem; }
+.nav-links { display: flex; gap: 20px; }
+.nav-links a { color: var(--text-secondary); font-size: 0.85rem; }
+.hero { max-width: 900px; margin: 0 auto; padding: 72px 24px 36px; }
+.kicker { color: var(--accent); font-size: 0.85rem; letter-spacing: 0.15em; font-weight: 500; margin-bottom: 20px; }
+.hero h1 { font-size: 2.2rem; line-height: 1.3; margin-bottom: 16px; }
+.hero-dek { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 32px; }
+.host { display: inline-flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--text-muted); }
+.conclusion-card { padding: 32px 36px; background: var(--bg-card); border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 16px; box-shadow: 0 4px 20px rgba(217,119,6,0.06); }
+.conclusion-emoji { font-size: 2rem; margin-bottom: 12px; }
+.conclusion-text { font-size: 1.2rem; font-weight: 600; line-height: 1.7; margin-bottom: 8px; }
+.conclusion-sub { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.7; }
+.data-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.data-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 14px; padding: 24px 20px; text-align: center; transition: box-shadow 0.2s; }
+.data-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.06); }
+.data-label { font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.08em; margin-bottom: 8px; }
+.data-value { font-size: 1.6rem; font-weight: 700; }
+.data-change { font-size: 0.9rem; margin-top: 6px; }
+.data-note { font-size: 0.78rem; color: var(--text-light); margin-top: 4px; }
+.red { color: var(--red); }
+.green { color: var(--green); }
+.section-head { display: grid; grid-template-columns: 100px 1fr; gap: 20px; align-items: baseline; margin-bottom: 32px; }
+.section-num { font-size: 0.85rem; color: var(--accent); letter-spacing: 0.12em; border-top: 1px solid var(--accent); padding-top: 6px; }
+.section-title { font-size: 1.6rem; }
+.section-lede { color: var(--text-muted); margin-top: 4px; font-size: 0.9rem; }
+.prose p { font-size: 1.02rem; line-height: 1.9; margin-bottom: 16px; color: var(--text-primary); }
+.prose strong { color: var(--accent); font-weight: 600; }
+.action-card { background: var(--bg-warm); border-radius: 14px; padding: 24px 28px; margin-bottom: 16px; border: 1px solid var(--border-light); }
+.action-card h4 { font-size: 1rem; margin-bottom: 8px; }
+.action-card p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.7; }
+.watch-item { display: flex; align-items: center; gap: 16px; padding: 16px 20px; background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 12px; margin-bottom: 12px; }
+.watch-date { font-size: 0.85rem; color: var(--accent); font-weight: 600; min-width: 90px; }
+.watch-text { font-size: 0.95rem; color: var(--text-secondary); }
+.archive-grid { display: flex; flex-wrap: wrap; gap: 12px; }
+.archive-link { padding: 8px 16px; background: var(--bg-elevated); border: 1px solid var(--border-light); border-radius: 8px; font-size: 0.88rem; color: var(--text-secondary); transition: all 0.2s; }
+.archive-link:hover { color: var(--accent); border-color: var(--accent); }
+.disclaimer { padding: 24px; background: var(--bg-elevated); border-radius: 12px; font-size: 0.82rem; color: var(--text-muted); line-height: 1.7; border: 1px solid var(--border-light); }
+footer { padding: 32px 0; text-align: center; font-size: 0.82rem; color: var(--text-light); border-top: 1px solid var(--border-light); }
+.warning-highlight { background: #FEF2F2; border-left: 4px solid var(--red); padding: 16px 20px; border-radius: 10px; margin: 16px 0; }
+.warning-highlight p { margin: 0; font-size: 0.95rem; color: #991B1B; }
+.warning-highlight strong { color: #DC2626; }
+.good-highlight { background: #ECFDF5; border-left: 4px solid var(--green); padding: 16px 20px; border-radius: 10px; margin: 16px 0; }
+.good-highlight p { margin: 0; font-size: 0.95rem; color: #065F46; }
+@media (max-width: 640px) {
+  .data-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero h1 { font-size: 1.6rem; }
+  .section-head { grid-template-columns: 1fr; gap: 8px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">🔹 圆汇众 · 每日股市白话</div>
+  <div class="nav-links">
+    <a href="#conclusion">结论</a>
+    <a href="#data">数据</a>
+    <a href="#tencent">腾讯</a>
+    <a href="#nasdaq">纳指</a>
+    <a href="#action">建议</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="kicker">DAILY BRIEF · 2026-12-24 周四 · 第86期 · 圣诞前夕半日市</div>
+  <h1>📊 腾讯 + 纳斯达克 · 今日速报 · 2026-12-24</h1>
+  <p class="hero-dek">小白也能看懂的当日股市快报 —— 不说术语，只说人话</p>
+  <div class="host">🔹 主理人：圆汇众 · 腾讯自选股股票投研专家团</div>
+</header>
+
+<div class="container">
+
+<section id="conclusion" style="padding-top: 0;">
+  <div class="conclusion-card">
+    <div class="conclusion-emoji">😐</div>
+    <div class="conclusion-text">先说结论：<strong>昨天腾讯放量大涨后，今天只是小小歇了口气，跌 0.61% 报 358.4 港元——属于"涨完喘口气"，不是变脸，不用慌也不用乐。</strong>昨晚美股倒是争气，纳指涨 1.14% 重新站上 <strong>25,000 点</strong>，芯片和 AI 股又活了。<strong>今天港股是圣诞前夕半天市、明天全天休市，美国今晚也提前收市，假期前后成交清淡，稳住看就好。</strong></div>
+    <div class="conclusion-sub">
+      腾讯开 356.8 · 高 361.6 · 低 355.8，上午盘中报 <strong>358.4，跌 2.2 港元（-0.61%）</strong>，缩量整理。<br>
+      纳指美东 12/23 周三收 <strong>25,028.96 点，涨 282.98 点（+1.14%）</strong>，重回 25,000 关口（这是最新收盘）。<br>
+      一句话：<strong>腾讯歇脚、美股回血，都不用大惊小怪；假期来临，拿住的安心过节，别在半日市里手痒乱动。</strong>
+    </div>
+  </div>
+</section>
+
+<section id="data">
+  <div class="section-head">
+    <div class="section-num">01 / DATA</div>
+    <div>
+      <h2 class="section-title">关键数据一览</h2>
+      <p class="section-lede">腾讯为 12/24 上午盘中价（半日市） · 美股为美东 12/23 周三收盘 · 美债为 12/23 尾盘 · 数据截至北京时间 12/24 中午</p>
+    </div>
+  </div>
+  <div class="data-grid">
+    <div class="data-card">
+      <div class="data-label">腾讯今日价</div>
+      <div class="data-value green">358.4</div>
+      <div class="data-change green">↓ -2.2 (-0.61%)</div>
+      <div class="data-note">港元 · 昨天大涨后小幅回吐，缩量</div>
+    </div>
+    <div class="data-card">
+      <div class="data-label">距圆桌报告 460.8</div>
+      <div class="data-value">还差 102.4</div>
+      <div class="data-change">约 22.2%</div>
+      <div class="data-note">比上期(20.3%)略拉开，长期目标别急</div>
+    </div>
+    <div class="data-card">
+      <div class="data-label">纳斯达克指数</div>
+      <div class="data-value red">25,028.96</div>
+      <div class="data-change red">↑ +282.98 (+1.14%)</div>
+      <div class="data-note">美东 12/23 周三 · 收复 25,000 关口</div>
+    </div>
+    <div class="data-card">
+      <div class="data-label">美债 10 年期收益率</div>
+      <div class="data-value red">约 5.02%</div>
+      <div class="data-change">仍站 5% 上方</div>
+      <div class="data-note">白话：借钱成本还在 5% 以上，加息阴影没散</div>
+    </div>
+    <div class="data-card">
+      <div class="data-label">腾讯今日资金</div>
+      <div class="data-value red">合计净进约 0.97 亿</div>
+      <div class="data-change">大户基本没动 · 散户净买约 0.97 亿</div>
+      <div class="data-note">大户歇手观望，钱是小散户慢慢进的</div>
+    </div>
+    <div class="data-card">
+      <div class="data-label">本日热点</div>
+      <div class="data-value red" style="font-size:1.15rem;line-height:1.5;">圣诞假期来了</div>
+      <div class="data-change">港股半日市 · 明后天休市</div>
+      <div class="data-note">美股今晚提前 3 小时收、12/25 休市</div>
+    </div>
+  </div>
+  <div class="good-highlight">
+    <p>✅ <strong>今天的三点宽心：</strong>①腾讯昨天一口气涨 4.64% 收 360.6（盘中一度冲 368），今天只回吐 <strong>0.61%</strong>，属于很温和的歇脚，昨天的成果基本守住；②<strong>昨晚美股三大指数全涨</strong>，纳指 +1.14% 重回 25,000，AI 明星 Anthropic 暴涨 10.92%、英伟达涨 4.36%，外围情绪转暖；③离一年最低点 333 还有 <strong>约 7.6% 的安全垫</strong>，没跌回危险区。</p>
+  </div>
+  <div class="warning-highlight">
+    <p>⚠️ <strong>三件事心里有数：</strong>①<strong>美国 11 月物价数据偏热</strong>——核心物价同比涨到 3.4%，是 2023 年 11 月以来最高，市场现在认为<strong>明年 1 月加息的概率高达 85%</strong>，美债 10 年期仍在 5.02% 上方，这根压着全球股市的石头没搬走；②<strong>大户今天几乎没动手</strong>（主力净流入仅约 5 万），昨天净买 7.79 亿的劲头暂歇，说明大资金也在等假期和 1 月议息；③<strong>假期休市</strong>——港股今天中午就收、明天（12/25）全天休市，美股今晚提前收、明天休市，节前节后海外若有突发消息，要等 12/28 周一才集中反应。<strong>不慌、不追、稳住过节。</strong></p>
+  </div>
+</section>
+
+<section id="tencent">
+  <div class="section-head">
+    <div class="section-num">02 / TENCENT</div>
+    <div>
+      <h2 class="section-title">腾讯今天发生了什么</h2>
+      <p class="section-lede">一句话：昨天放量大涨，今天缩量小歇，大户按兵不动</p>
+    </div>
+  </div>
+  <div class="prose">
+    <p><strong>价格：</strong>昨天（12/23）是近期最猛的一天，收 <strong>360.6、涨 4.64%</strong>，盘中最高摸到 368，全天成交约 <strong>143 亿港元</strong>（是平常的三倍左右）。今天圣诞前夕只有上午半天市，开在 356.8，最高 361.6、最低 355.8，上午报 <strong>358.4、微跌 0.61%</strong>，成交约 24 亿港元明显缩量——<strong>就是大涨之后喘口气，没把昨天的涨幅吐回去</strong>。</p>
+    <p><strong>资金面：</strong>今天上午大户（主力）<strong>基本没动，净买约 5 万元</strong>，散户<strong>净买约 0.97 亿</strong>，两边合计净进约 0.97 亿港元，都是小数目。对比昨天大户真金白银净买 7.79 亿，今天明显是"歇手观望"。南向资金（内地借港股通买港股的钱）12/23 全天：沪市通道净卖腾讯 6.91 亿、深市通道净买 6.80 亿，<strong>两边一抵几乎打平（净卖约 0.11 亿）</strong>，但腾讯仍是南向成交额最大的股票（合计约 90 亿），说明关注度没降；今天盘中的南向单独数据没拿到，不编。</p>
+    <p><strong>关键价位提醒：</strong>往上 <strong>361.6（今日高）→ 368（昨天高点）→ 370（整数关）</strong>，站稳 368 才算把昨天的强势续上；往下 <strong>355.8（今日低）→ 351.6（昨天开盘）→ 344.6（12/22 收盘支撑）</strong>。距圆桌报告说的 460.8 还差 <strong>102.4 港元（22.2%）</strong>，比上期 20.3% 略拉开一点——长期目标，节奏放慢别急。</p>
+  </div>
+</section>
+
+<section id="nasdaq">
+  <div class="section-head">
+    <div class="section-num">03 / NASDAQ</div>
+    <div>
+      <h2 class="section-title">纳斯达克今天发生了什么</h2>
+      <p class="section-lede">一句话：AI 和芯片股回血，纳指重上 25,000，但加息阴影还在</p>
+    </div>
+  </div>
+  <div class="prose">
+    <p><strong>最新收盘：</strong>美东 12/23 周三，纳指收 <strong>25,028.96 点，涨 1.14%（+282.98 点）</strong>，重新站上 25,000 整数关；道指涨 0.65% 报 50,106.46，标普涨 0.82% 报 7,378.44，三大指数齐涨。<strong>领涨的是 AI 和芯片</strong>：AI 公司 Anthropic 暴涨 10.92%、市值重回 2 万亿美元；英伟达涨 4.36%（消息说 SpaceX 预计 2027 年要采购约 2,500 亿美元的英伟达芯片，相当于英伟达同期预期销售额的三分之一以上）；SpaceX 涨 3.03%，博通、AMD、英特尔等芯片股普涨。中概股则基本平盘（纳斯达克中国金龙指数 -0.02%）。</p>
+    <p><strong>但有个坏消息压着：</strong>同一天公布的美国 <strong>11 月物价数据偏热</strong>——整体物价比去年涨 3.8%、比预期还高，核心物价涨 3.4%、创 2023 年 11 月以来新高；三季度经济增速确认 4.3% 依然强劲。数据一出来，市场把<strong>明年 1 月加息的概率推到 85%</strong>，10 年期美债收益率停在 <strong>5.02%</strong> 高位、美元指数逼近 21 个月高位。另外美国 12 月消费者信心指数从 102.4 掉到 92.2，老百姓对高物价和高利率有点发愁。<strong>简单说：AI 故事让股市涨，但"钱贵、可能还要加息"这盆冷水一直没倒掉。</strong></p>
+    <p><strong>对腾讯 / A 股的连带影响：</strong>昨晚美股 AI、芯片回暖，对今天港股科技股是偏正面的托底，但<strong>中概股没跟涨</strong>、腾讯今天也只是小歇，说明这波暖意主要还在美国 AI 圈里转，还没大规模溢到中国资产。假期安排要记牢：<strong>美股因圣诞今晚提前 3 小时收盘、12/25 休市一天；港股今天中午收市、12/25 也休市</strong>。节前成交会清淡，真正的新方向大概率要等 12/28 周一全市场恢复后再看。</p>
+  </div>
+</section>
+
+<section id="action">
+  <div class="section-head">
+    <div class="section-num">04 / ACTION</div>
+    <div>
+      <h2 class="section-title">小白行动建议</h2>
+      <p class="section-lede">不是买卖指令，只是帮你把思路理清楚</p>
+    </div>
+  </div>
+  <div class="action-card">
+    <h4>🙂 已经拿着的人</h4>
+    <p><strong>安心拿着过节就好。</strong>昨天那根放量大阳线（+4.64%）今天只回吐 0.61%，基本守住，大户只是歇手不是跑路。只要不跌回 <strong>351.6（昨天开盘）/ 344.6（12-22 收盘）</strong>下方，这波反弹就还立得住。假期里别盯盘焦虑，12/28 周一再看全市场怎么开。</p>
+  </div>
+  <div class="action-card">
+    <h4>🤔 想买的人</h4>
+    <p><strong>半日市 + 假期前，最没必要急着动手。</strong>成交清淡时价格容易晃，参考意义也小。更稳的是等节后（12/28 起）看两件事：要么<strong>回踩 351-355 不破</strong>再考虑分批，要么<strong>放量站稳 368 上方</strong>确认昨天不是"一日游"再跟。另外 1 月加息概率已到 85%，别把子弹一次打光。</p>
+  </div>
+  <div class="warning-highlight">
+    <p>⚠️ <strong>今天最该警惕的事</strong>：①<strong>核心物价创近三年新高、1 月加息概率 85%</strong>——这是压在所有股票头上的大石头，美债还在 5% 以上，假期里若有美国新数据或官员讲话，可能扰动节后开盘；②<strong>昨天大户净买 7.79 亿、今天却几乎没动</strong>，大资金在等，别把一天大涨当"稳了"；③<strong>圣诞假期流动性薄</strong>——港股半日市、明后天休市，美股今晚提前收、明天休，节前量能小、波动可能被放大。<strong>正确姿势：不慌、不追、拿住、安心过节。</strong></p>
+  </div>
+</section>
+
+<section id="watch">
+  <div class="section-head">
+    <div class="section-num">05 / WATCH</div>
+    <div>
+      <h2 class="section-title">下次重点关注</h2>
+      <p class="section-lede">这几件大事，会直接影响接下来的涨跌</p>
+    </div>
+  </div>
+  <div class="watch-item">
+    <div class="watch-date">12/25 - 12/28</div>
+    <div class="watch-text"><strong>圣诞假期 + 节后首日（12/28 周一）</strong>——港股 12/24 半日市、12/25 休市，美股 12/24 提前收、12/25 休市；假期交投清淡，重点看 12/28 全市场恢复后，昨天腾讯这波反弹能不能延续、美股 AI 情绪能不能传到中概和港股。</div>
+  </div>
+  <div class="watch-item">
+    <div class="watch-date">2027 年 1 月</div>
+    <div class="watch-text"><strong>美联储 1 月议息 + 美债 5% 关口</strong>——目前市场认为 1 月加息概率约 85%，核心物价创近三年新高是主因。留意 1 月会议前后的措辞和美债收益率，这决定全球股市（含腾讯）的压力是松还是紧。</div>
+  </div>
+  <div class="watch-item">
+    <div class="watch-date">节后盯盘</div>
+    <div class="watch-text">腾讯看两件事：<strong>能否重新站稳 360、再冲 368 / 370</strong>（回踩看 351.6 / 344.6 撑不撑得住）；<strong>大户资金节后会不会接力</strong>——今天几乎按兵不动，节后是否重现昨天净买 7.79 亿的劲头，是这波反弹成色的关键。</div>
+  </div>
+</section>
+
+<section id="archive">
+  <div class="section-head">
+    <div class="section-num">06 / ARCHIVE</div>
+    <div>
+      <h2 class="section-title">往期日报</h2>
+      <p class="section-lede">最近 7 期 · 完整归档见 <a href="archive/">archive 目录</a></p>
+    </div>
+  </div>
+  <div class="archive-grid">
+    <a class="archive-link" href="archive/2026-12-23.html">12-23 周三</a>
+    <a class="archive-link" href="archive/2026-12-22.html">12-22 周二</a>
+    <a class="archive-link" href="archive/2026-12-21.html">12-21 周一</a>
+    <a class="archive-link" href="archive/2026-12-17.html">12-17 周四</a>
+    <a class="archive-link" href="archive/2026-12-16.html">12-16 周三</a>
+    <a class="archive-link" href="archive/2026-12-15.html">12-15 周二</a>
+    <a class="archive-link" href="archive/2026-12-14.html">12-14 周一</a>
+  </div>
+  <p style="margin-top:20px;font-size:0.9rem;color:var(--text-muted);">📄 想在深度里看懂这场"算力 VS 人形机器人"辩论？<a href="roundtable-2026-06-09.html">点这里看首期圆桌深度报告</a>。</p>
+</section>
+
+<div class="container">
+  <div class="disclaimer">
+    ⚠️ 以上内容由 AI 基于公开信息整理生成，仅供参考，不构成任何投资建议。投资有风险，决策需谨慎。
+  </div>
+</div>
+
+<footer>
+  🔹 圆汇众 · 腾讯自选股股票投研专家团 · 每日中午白话更新
+</footer>
+
+</body>
+</html>
